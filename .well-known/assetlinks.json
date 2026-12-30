@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "jp.nekopoke.myanmarroute",
+      "sha256_cert_fingerprints": [
+        "46:46:83:73:2A:4B:41:25:E2:D8:5E:DD:92:A9:86:8D:3F:B5:F4:2B:E3:1F:6E:89:12:D5:75:47:CC:7C:1F:58"
+      ]
+    }
+  }
+]
