@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "jp.nekopoke.myanmarroute",
       "sha256_cert_fingerprints": [
-        "46:46:83:73:2A:4B:41:25:E2:D8:5E:DD:92:A9:86:8D:3F:B5:F4:2B:E3:1F:6E:89:12:D5:75:47:CC:7C:1F:58"
+        "46:46:83:73:2A:4B:41:25:E2:D8:5E:DD:92:A9:86:8D:3F:B5:F4:2B:E3:1F:6E:89:12:D5:75:47:CC:7C:1F:58",
+        "BC:8F:7C:47:6D:3A:22:5A:51:F7:68:DF:EC:05:09:48:A6:AC:69:F1:82:DE:EC:42:4D:82:B7:33:B1:6B:8D:31",
+        "5C:EA:1D:CB:72:8B:49:4E:E6:FB:CE:1F:8A:E7:D8:34:3F:FD:6D:B0:77:D9:49:37:60:CF:6C:9B:6C:77:EC:70"
       ]
     }
   }
